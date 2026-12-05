@@ -10,8 +10,6 @@
 - jd or darian
 - im a dude and im an adult
 - imagine something really cool here
-
-! derichs lover boy 
 ```
 
 
